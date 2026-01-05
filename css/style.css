@@ -1,0 +1,17 @@
+@charset "uft-8";
+
+.mv {
+    position: relative;
+    background: url(../img/mv.jpg) no-repeat center/cover;
+    height: 100vh;
+    width: 100vw;
+}
+
+.title {
+    position: absolute;
+    font-size: 50px;
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
